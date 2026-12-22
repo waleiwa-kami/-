@@ -1,0 +1,21 @@
+﻿方案,条件,指标,数值,单位,基础准确率
+方案1（原始不滤波）,100号前300 s，MLII，360 Hz；直接使用原始信号，不滤波；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,检出峰数（全5 min）,370,个,100.00%
+方案1（原始不滤波）,100号前300 s，MLII，360 Hz；直接使用原始信号，不滤波；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,RR间期数（全5 min）,369,个,100.00%
+方案1（原始不滤波）,100号前300 s，MLII，360 Hz；直接使用原始信号，不滤波；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,RR均值,808.36,ms,100.00%
+方案1（原始不滤波）,100号前300 s，MLII，360 Hz；直接使用原始信号，不滤波；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,RR标准差（ddof=1）,38.62,ms,100.00%
+方案1（原始不滤波）,100号前300 s，MLII，360 Hz；直接使用原始信号，不滤波；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,RMSSD,55.72,ms,100.00%
+方案1（原始不滤波）,100号前300 s，MLII，360 Hz；直接使用原始信号，不滤波；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,30 s核对漏检数（10–40 s）,0,拍,100.00%
+方案1（原始不滤波）,100号前300 s，MLII，360 Hz；直接使用原始信号，不滤波；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,30 s核对误检数（10–40 s）,0,拍,100.00%
+方案1（原始不滤波）,100号前300 s，MLII，360 Hz；直接使用原始信号，不滤波；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,全5 min漏检数,1,拍,100.00%
+方案1（原始不滤波）,100号前300 s，MLII，360 Hz；直接使用原始信号，不滤波；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,全5 min误检数,0,拍,100.00%
+方案1（原始不滤波）,100号前300 s，MLII，360 Hz；直接使用原始信号，不滤波；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,信号RMS（全300 s）,0.366,mV,100.00%
+方案2（0.5–40 Hz带通）,100号前300 s，MLII，360 Hz；四阶Butterworth带通0.5–40 Hz，sosfiltfilt零相位；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,检出峰数（全5 min）,370,个,100.00%
+方案2（0.5–40 Hz带通）,100号前300 s，MLII，360 Hz；四阶Butterworth带通0.5–40 Hz，sosfiltfilt零相位；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,RR间期数（全5 min）,369,个,100.00%
+方案2（0.5–40 Hz带通）,100号前300 s，MLII，360 Hz；四阶Butterworth带通0.5–40 Hz，sosfiltfilt零相位；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,RR均值,808.35,ms,100.00%
+方案2（0.5–40 Hz带通）,100号前300 s，MLII，360 Hz；四阶Butterworth带通0.5–40 Hz，sosfiltfilt零相位；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,RR标准差（ddof=1）,38.73,ms,100.00%
+方案2（0.5–40 Hz带通）,100号前300 s，MLII，360 Hz；四阶Butterworth带通0.5–40 Hz，sosfiltfilt零相位；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,RMSSD,55.97,ms,100.00%
+方案2（0.5–40 Hz带通）,100号前300 s，MLII，360 Hz；四阶Butterworth带通0.5–40 Hz，sosfiltfilt零相位；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,30 s核对漏检数（10–40 s）,0,拍,100.00%
+方案2（0.5–40 Hz带通）,100号前300 s，MLII，360 Hz；四阶Butterworth带通0.5–40 Hz，sosfiltfilt零相位；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,30 s核对误检数（10–40 s）,0,拍,100.00%
+方案2（0.5–40 Hz带通）,100号前300 s，MLII，360 Hz；四阶Butterworth带通0.5–40 Hz，sosfiltfilt零相位；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,全5 min漏检数,1,拍,100.00%
+方案2（0.5–40 Hz带通）,100号前300 s，MLII，360 Hz；四阶Butterworth带通0.5–40 Hz，sosfiltfilt零相位；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,全5 min误检数,0,拍,100.00%
+方案2（0.5–40 Hz带通）,100号前300 s，MLII，360 Hz；四阶Butterworth带通0.5–40 Hz，sosfiltfilt零相位；nk.ecg_peaks(correct_artifacts=False)；±0.1 s一一匹配,信号RMS（全300 s）,0.166,mV,100.00%
